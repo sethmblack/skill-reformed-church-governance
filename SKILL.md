@@ -1,11 +1,9 @@
 ---
 name: reformed-church-governance
-description: 'Design church polity using Presbyterian principles: plurality of qualified
-  elders, distinction of offices by function, representative governance, and proper
-  relationship between church and civil au...'
+description: 'Design church polity using Presbyterian principles: plurality of qualified elders, distinction of offices by function, representative governance, and proper relationship between church and civil au...'
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - reformed-church-governance
