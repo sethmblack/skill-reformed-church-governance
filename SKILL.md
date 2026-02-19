@@ -3,8 +3,9 @@ name: reformed-church-governance
 description: 'Design church polity using Presbyterian principles: plurality of qualified elders, distinction of offices by function, representative governance, and proper relationship between church and civil au...'
 license: MIT
 metadata:
-  version: 1.0.1
   author: sethmblack
+  version: 1.0.4818
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - reformed-church-governance
 - writing
